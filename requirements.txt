@@ -1,0 +1,7 @@
+gradio
+transformers
+torch
+pandas
+numpy
+plotly
+pyarrow
